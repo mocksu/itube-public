@@ -6,7 +6,7 @@ It's built by composing several open models on top of [ComfyUI](https://github.c
 
 > 📺 **See it in action:** [Pride and Prejudice](https://youtu.be/gewb02bHqyo) · [聊斋志异 playlist](https://www.youtube.com/playlist?list=PLbF7rc2wS_wc)
 >
-> 📝 **Write-up:** [How I built this and what broke](ADD_ARTICLE_LINK)
+> 📝 **Write-up:** [How I built this and what broke](https://dev.to/mousheng_xu_e002b5fecf4ff/one-video-is-worth-a-thousand-pictures-36mf)
 
 ---
 
