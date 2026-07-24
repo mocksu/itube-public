@@ -1,0 +1,80 @@
+# ── ComfyUI installs (external, not part of this repo) ──
+ComfyUI/
+ComfyUI_move/
+comfyui/
+comfy_kitchen/
+
+# ── Model weights (huge, licensed separately — never commit) ──
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.onnx
+*.gguf
+models/
+checkpoints/
+loras/
+vae/
+clip/
+insightface/
+pulid/
+musetalk_models/
+
+# ── Python environments ──
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+pip-log.txt
+
+# ── Pipeline outputs & working dirs ──
+outputs/
+output/
+*_audio/
+*_images/
+*_video/
+scenes/
+tmp/
+temp/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# ── Secrets & local config (never commit) ──
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+credentials.*
+config.local.*
+uploads.conf
+
+# ── Editor / OS cruft ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ── Logs ──
+*.log
+logs/
+
+# ── Queue / batch working files (uncomment if you don't want to share these) ──
+# que.*.txt
